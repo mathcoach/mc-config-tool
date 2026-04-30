@@ -27,7 +27,7 @@ import de.htwsaar.config.processor.text.StringEscapeUtils;
 @SupportedAnnotationTypes({
 	"de.htwsaar.config.annotation.NeedConfig",
 	"de.htwsaar.config.annotation.NeedConfigs",})
-@SupportedSourceVersion(SourceVersion.RELEASE_8)
+@SupportedSourceVersion(SourceVersion.RELEASE_21)
 @SupportedOptions(value = NeedConfigGenerator.CONFIG_PACKAGE)
 public class NeedConfigGenerator extends MCAbstractAnnotationProcessor {
 
