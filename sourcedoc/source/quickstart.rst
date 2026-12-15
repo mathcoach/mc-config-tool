@@ -31,7 +31,7 @@ Extend the Maven pom.xml with this dependency:
 .. code-block:: xml
 
    <properties>
-       <mc.config.verion>4.2.4</mc.config.version>
+       <mc.config.verion>5.0.0</mc.config.version>
    </properties>
 
    <dependencies>
