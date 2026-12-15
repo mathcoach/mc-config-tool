@@ -44,12 +44,12 @@
     </build>
     <dependencies>
         <dependency>
-            <groupId>io.github.mathcoach</groupId>
+            <groupId>${project.groupId}</groupId>
             <artifactId>mc-config-tool</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>io.github.mathcoach</groupId>
+            <groupId>${project.groupId}</groupId>
             <artifactId>mc-config-tool-jar-test</artifactId>
             <version>${project.version}</version>
         </dependency>
