@@ -2,11 +2,15 @@ package de.htwsaar.config;
 
 import java.net.URI;
 import java.net.URISyntaxException;
+import de.htwsaar.config.annotation.NeedConfig;
 
 /**
  *
  * @author hbui
  */
+@NeedConfig(
+    name="need.some.config"
+)
 public class JarTesting {
 
     public static void main(String[] args) throws URISyntaxException {

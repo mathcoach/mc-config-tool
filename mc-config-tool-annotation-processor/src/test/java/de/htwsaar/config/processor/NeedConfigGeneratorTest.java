@@ -216,7 +216,7 @@ class NeedConfigGeneratorTest {
 	}
     
     
-    // Process sugguestValue
+    // Process suguestValue
     @Test
 	void processASuggestValue(){
 		final String source = 
@@ -227,7 +227,7 @@ class NeedConfigGeneratorTest {
 "@NeedConfig(\n" +
 "	name = \"config-single-testing\",\n" + 
 "	description = \"Some description\"," + 
-"   sugguestValues = {\"sugguestValues 1\", \"sugguestValues 2\"} " +            
+"   suggestValues = {\"suguestValues 1\", \"suguestValues 2\"} " +            
 ")\n" +
 "public class ASuggestValue {\n" +
 "	\n" +
@@ -241,8 +241,8 @@ class NeedConfigGeneratorTest {
         StringSubject genSrc = assertThat(compilation)
             .generatedSourceFile("de.htwsaar.config.testing.suggestval.GenConfigEntry")
             .contentsAsUtf8String();
-        genSrc.contains(".addSuggestValue(\"sugguestValues 1\")");
-        genSrc.contains(".addSuggestValue(\"sugguestValues 2\")");
+        genSrc.contains(".addSuggestValue(\"suguestValues 1\")");
+        genSrc.contains(".addSuggestValue(\"suguestValues 2\")");
 	}
     
 }

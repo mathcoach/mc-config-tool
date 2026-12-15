@@ -47,11 +47,11 @@ class ConfigCollectorTest {
 	}
 	
 	@Test
-	void addAnSugguestValueToAConfig() {
+	void addAnSuggestValueToAConfig() {
 		Map<String, ConfigEntries.Entry> configEntryMap = ConfigCollector.collectConfigAsMap();
 		ConfigEntries.Entry artificialConfig = configEntryMap.get(ConfigMockGenerator.ARTIFICIAL_CONFIG);
 		assertThat(artificialConfig.getName()).isEqualTo(ConfigMockGenerator.ARTIFICIAL_CONFIG);
-		final String suggestValue = "a sugesst value on runtime";
+		final String suggestValue = "a suggest value on runtime";
 		artificialConfig.addSuggestValue(suggestValue);
 		assertThat(artificialConfig.suggestValue()).contains(suggestValue);
 	}

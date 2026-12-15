@@ -4,14 +4,14 @@
     <parent>
         <groupId>io.github.mathcoach</groupId>
         <artifactId>mc-config-tool-metapom</artifactId>
-        <version>4.2.8</version>
+        <version>5.0.0-SNAPSHOT</version>
     </parent>
         
     <artifactId>mc-config-tool-jar-test</artifactId>    
     
     <description>
         This module simulates a Java Application which is packaged and distributed as a fat JAR. A Configuration
-        File is placed in Jar, sothat is can be read as Resource.
+        File is placed in Jar, so that is can be read as Resource.
     </description>
     
     <packaging>jar</packaging>
@@ -47,7 +47,12 @@
             </plugin>
         </plugins>
     </build>
-    <dependencies>        
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>mc-config-tool-annotation-processor</artifactId>
+            <version>${project.version}</version>
+        </dependency>
         <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>

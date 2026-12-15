@@ -282,7 +282,7 @@ In Java-Datei, welche ein Konfiguration-Parameter braucht.
 @NeedConfig(
     name= "Name der Konfiguration-parameter 1",
     description= "Die Beschreibung der KP",
-    sugguestValues= {
+    suguestValues= {
         "Value 1",
         "Value 2"
     }
@@ -301,7 +301,7 @@ etwa so schreiben:
     @NeedConfig(
         name= "Name der Konfiguration-parameter 1",
         description= "Die Beschreibung der KP",
-        sugguestValues= {
+        suguestValues= {
             "Value 1",
             "Value 2"
         }
@@ -309,7 +309,7 @@ etwa so schreiben:
     @NeedConfig(
         name= "Name der Konfiguration-parameter 2",
         description= "Die Beschreibung der KP",
-        sugguestValues= {
+        suguestValues= {
             "Value 1",
             "Value 2"
         }

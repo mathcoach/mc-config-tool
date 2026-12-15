@@ -9,7 +9,7 @@ import de.htwsaar.config.annotation.NeedConfig;
 @NeedConfig(
 	name = ConfigMockGenerator.DUMMY_CONFIG,
 	description = "a description \"about\" the dummy-config",
-	sugguestValues = "No\thing"
+	suggestValues = "No\thing"
 )
 @NeedConfig(
 	name = ConfigMockGenerator.ARTIFICIAL_CONFIG

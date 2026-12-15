@@ -17,7 +17,7 @@ public final class ArtificialGenConfigEntry implements ConfigEntries{
 new Entry[]{
 			new Entry(ConfigMockGenerator.ARTIFICIAL_CONFIG)
 				.addUseIn(ArtificialGenConfigEntry.class.getName() , "an artificial description about the dummy-config")
-				.addSuggestValue("sugguested")
+				.addSuggestValue("suguested")
 			,
 		}
 		;

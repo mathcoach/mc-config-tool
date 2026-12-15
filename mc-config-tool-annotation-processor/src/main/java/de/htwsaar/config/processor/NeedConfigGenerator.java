@@ -27,7 +27,7 @@ import de.htwsaar.config.processor.text.StringEscapeUtils;
 @SupportedAnnotationTypes({
 	"de.htwsaar.config.annotation.NeedConfig",
 	"de.htwsaar.config.annotation.NeedConfigs",})
-@SupportedSourceVersion(SourceVersion.RELEASE_21)
+@SupportedSourceVersion(SourceVersion.RELEASE_25)
 @SupportedOptions(value = NeedConfigGenerator.CONFIG_PACKAGE)
 public class NeedConfigGenerator extends MCAbstractAnnotationProcessor {
 
@@ -98,7 +98,7 @@ public class NeedConfigGenerator extends MCAbstractAnnotationProcessor {
 			entries.put(configName, e);
 		}
 		e.addUseIn(userName, getDescription(annotation.description()));
-		for (String s : annotation.sugguestValues()) {
+		for (String s : annotation.suggestValues()) {
 			e.addSuggestValue(s);
 		}
 	}
